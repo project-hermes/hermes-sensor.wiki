@@ -14,3 +14,12 @@ This is a prebuilt development board created by Particle. It contains a GNSS rec
 
 ## Depth Sensor
 The Bar30 depth/pressure sensor can operate up to 30bar (300m/1000ft) and has a 2mm resolution. It is waterproof, salt water resistant and has a built in temperature sensor.
+
+## Temperature Probe
+This is the DS18B20 waterproof temperature probe. It has a ±0.5°C accuracy with 12 bits of resolution.
+
+## Alternative Temperature Probe
+This is a prebuilt waterproof version of the Measurement Specialties TSYS01. It has a high accuracy of ±0.1°C. It is designed to about a 1 second response time when the diver is moving and 2 seconds if sitting still.
+
+## Internal Temperature Sensor
+This is a simple temperature sensor that is internal to hermes. It has an accuracy of ±0.25°C and will be used to prevent any thermal noise that might be created if hermes is left out in the sun and heats past the ambient temperature. 
